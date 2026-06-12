@@ -1,0 +1,11 @@
+node_modules
+.omx
+dist
+.vitepress/cache
+docs/.vitepress/cache
+docs/.vitepress/dist
+.DS_Store
+*.local
+*.log
+pnpm-lock.yaml
+yarn.lock
